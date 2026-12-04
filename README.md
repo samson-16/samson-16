@@ -40,13 +40,16 @@
 
 I'm always open to interesting collaborations, software engineering opportunities, and conversations about technology. Feel free to reach out through any of the channels below.
 
-\<p align="center">   \<a href="mailto\:samsondemessie@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="https://www.linkedin.com/in/samson-demessie/">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="https://t.me/Sami_Ed">     \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" alt="Telegram" />   \</a>   \<a href="https://x.com/samsonayalew16">     \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" alt="X" />   \</a> \</p>
+\<p align="center">   \<a href="mailto\:samsondemessie\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://www.linkedin.com/in/samson-demessie/](https://www.linkedin.com/in/samson-demessie/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://t.me/Sami_Ed](https://t.me/Sami_Ed)">     \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" alt="Telegram" />   \</a>   \<a href="[https://x.com/samsonayalew16](https://x.com/samsonayalew16)">     \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" alt="X" />   \</a> \</p>
+
+\<p align="center">   \<img src="[https://www.gitskins.com/api/section/social?username=samson-16&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130339249%3Fu%3D985ea90425d5810c1c6e1280a6e355a037bf9d0c%26v%3D4](https://www.gitskins.com/api/section/social?username=samson-16\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130339249%3Fu%3D985ea90425d5810c1c6e1280a6e355a037bf9d0c%26v%3D4)" alt="Samson's GitHub social visual" /> \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://www.gitskins.com/api/section/social?username=samson-16&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130339249%3Fu%3D985ea90425d5810c1c6e1280a6e355a037bf9d0c%26v%3D4](https://www.gitskins.com/api/section/social?username=samson-16\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130339249%3Fu%3D985ea90425d5810c1c6e1280a6e355a037bf9d0c%26v%3D4)" alt="Samson's GitHub social visual" />
+&#x20; \<a href="[https://github.com/samson-16](https://github.com/samson-16)">GitHub\</a> ·
+&#x20; \<a href="[https://samied.me](https://samied.me)">Portfolio\</a>
 \</p>
 
+\<p align="center">
+&#x20; \<sub>Samson Demessie\</sub>
+\</p>
 
-<a href="https://github.com/samson-16">GitHub</a> · <a href="https://www.samied.me/">Website</a> · <a href="https://x.com/SAyalew80035">X</a>
-
-<p align="center"><sub>Samson Demessie · Founder profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=samson-16">GitSkins</a></sub></p>
