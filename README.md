@@ -1,72 +1,47 @@
-# 💫 About Me:
-# Hi, I'm Samson Demessie 👋
+## Building in public
 
-I'm a Software Engineering Graduate and full-stack developer, focused on building practical web applications,mobile apps, backend systems, and AI-powered tools.
+<div align="center">
 
-I enjoy solving real problems with clean, scalable software and I’m currently working with technologies like React,React Native, Next.js, Node.js, Express, Nestjs, FastAPI, PostgreSQL, and TypeScript.
-💞️ I am open to collaborating on exciting software development projects.<br>📫 How to reach me samsondemessie@gmail.com // +251975660501<br> 
+# Samson Demessie
 
+> Technical founder
 
-## 🌐 Connect with me:
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=samson-16"><img src="https://www.gitskins.com/api/section/hero?username=samson-16&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130339249%3Fu%3D985ea90425d5810c1c6e1280a6e355a037bf9d0c%26v%3D4" alt="samson-16 hero visual" /></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/samson-demessie/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge\&logo=firefox\&logoColor=#FF7139)](https://www.samied.me/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:samsondemessie@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4.svg?style=for-the-badge\&logo=telegram\&logoColor=white)](https://t.me/Sami_Ed)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F.svg?style=for-the-badge\&logo=instagram\&logoColor=white)](https://instagram.com/sami_demessie)
-[![Phone](https://img.shields.io/badge/Phone-%2B251975660501.svg?style=for-the-badge\&logo=phone\&logoColor=white)](tel:+251975660501)
+</div>
 
+## The point of view
 
-## 💻 Tech Stack
+> Software Engineer | Full-Stack Developer | Building scalable web &amp; mobile applications with Next.js, Nest.js, Express js &amp; Python
 
-### Languages
+- 🌐 [Website](https://www.samied.me/)
+- 👥 **46** followers · **40** following
 
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge\&logo=typescript\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
+*Small, useful work over vague claims.*
 
-### Frontend
+## Products and proof
 
-![React](https://img.shields.io/badge/React-20232a?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge\&logo=next.js\&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232a?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593d88?style=for-the-badge\&logo=redux\&logoColor=white)
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge\&logo=react-query\&logoColor=white)
+<table>
+<tr><td width="32%"><b><a href="https://github.com/samson-16/FlowBoard">FlowBoard</a></b></td><td>A selected project from this GitHub profile.<br/><sub>TypeScript · 2 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/samson-16/Lucy-sourcing">Lucy-sourcing</a></b></td><td>A selected project from this GitHub profile.<br/><sub>TypeScript · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/samson-16/HireLens">HireLens</a></b></td><td>A selected project from this GitHub profile.<br/><sub>TypeScript · 1 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/samson-16/Pennysubscription-backend">Pennysubscription-backend</a></b></td><td>A selected project from this GitHub profile.<br/><sub>JavaScript · 1 stars</sub></td></tr>
+</table>
 
-### Backend
+## Momentum
 
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge\&logo=node.js\&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404d59?style=for-the-badge\&logo=express\&logoColor=61DAFB)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge\&logo=nestjs\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge\&logo=fastapi)
+<table>
+<tr><td align="center"><b>66</b><br/><sub>repos</sub></td><td align="center"><b>28</b><br/><sub>stars</sub></td><td align="center"><b>159</b><br/><sub>contributions</sub></td></tr>
+</table>
 
-### Databases
+## Start a conversation
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge\&logo=supabase\&logoColor=white)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=samson-16&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130339249%3Fu%3D985ea90425d5810c1c6e1280a6e355a037bf9d0c%26v%3D4" alt="samson-16 social visual" />
+</p>
 
-### AI / Machine Learning
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-white?style=for-the-badge\&logo=opencv\&logoColor=black)
+<a href="https://github.com/samson-16">GitHub</a> · <a href="https://www.samied.me/">Website</a> · <a href="https://x.com/SAyalew80035">X</a>
 
-### Tools & Deployment
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge\&logo=github\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge\&logo=githubactions\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-000000?style=for-the-badge\&logo=netlify\&logoColor=00C7B7)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=samson-16&theme=darcula&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
-
-
-
-
+<p align="center"><sub>Samson Demessie · Founder profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=samson-16">GitSkins</a></sub></p>
