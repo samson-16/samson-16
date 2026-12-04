@@ -16,7 +16,7 @@
 
 ## The point of view
 
-> Software Engineer | Full-Stack Developer | Building scalable web & mobile applications with Next.js, NestJS, Express.js & Python
+> Software Engineer | Full-Stack Developer | TypeScript, JavaScript, Python & Go | Building Web, Mobile & Backend Systems
 
 - 🌐 [Website](https://www.samied.me)
 - 👥 **46** followers · **40** following
@@ -26,16 +26,32 @@
 ## Products and proof
 
 <table>
-<tr><td width="32%"><b><a href="https://github.com/samson-16/FlowBoard">FlowBoard</a></b></td><td>A selected project from this GitHub profile.<br/><sub>TypeScript · 2 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/samson-16/Lucy-sourcing">Lucy-sourcing</a></b></td><td>A selected project from this GitHub profile.<br/><sub>TypeScript · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/samson-16/HireLens">HireLens</a></b></td><td>A selected project from this GitHub profile.<br/><sub>TypeScript · 1 star</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/samson-16/Pennysubscription-backend">Pennysubscription-backend</a></b></td><td>A selected project from this GitHub profile.<br/><sub>JavaScript · 1 star</sub></td></tr>
+<tr>
+<td width="32%"><b><a href="https://github.com/samson-16/FlowBoard">FlowBoard</a></b></td>
+<td>A selected project from this GitHub profile.<br/><sub>TypeScript · 2 stars</sub></td>
+</tr>
+<tr>
+<td width="32%"><b><a href="https://github.com/samson-16/Lucy-sourcing">Lucy-sourcing</a></b></td>
+<td>A selected project from this GitHub profile.<br/><sub>TypeScript · 0 stars</sub></td>
+</tr>
+<tr>
+<td width="32%"><b><a href="https://github.com/samson-16/HireLens">HireLens</a></b></td>
+<td>A selected project from this GitHub profile.<br/><sub>TypeScript · 1 star</sub></td>
+</tr>
+<tr>
+<td width="32%"><b><a href="https://github.com/samson-16/Pennysubscription-backend">Pennysubscription-backend</a></b></td>
+<td>A selected project from this GitHub profile.<br/><sub>JavaScript · 1 star</sub></td>
+</tr>
 </table>
 
 ## Momentum
 
 <table>
-<tr><td align="center"><b>66</b><br/><sub>repos</sub></td><td align="center"><b>28</b><br/><sub>stars</sub></td><td align="center"><b>159</b><br/><sub>contributions</sub></td></tr>
+<tr>
+<td align="center"><b>66</b><br/><sub>repos</sub></td>
+<td align="center"><b>28</b><br/><sub>stars</sub></td>
+<td align="center"><b>159</b><br/><sub>contributions</sub></td>
+</tr>
 </table>
 
 ## Let's Connect
