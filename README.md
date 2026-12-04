@@ -1,14 +1,16 @@
-## Building in public
-
 <div align="center">
 
 # Samson Demessie
 
-> Technical founder
+**Software Engineer | Full-Stack Developer | AI Benchmark Engineer**
+
+<p>
+  Building web, mobile, and backend systems with TypeScript, JavaScript, Python, and Go.
+</p>
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=samson-16">
-    <img src="https://www.gitskins.com/api/section/hero?username=samson-16&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130339249%3Fu%3D985ea90425d5810c1c6e1280a6e355a037bf9d0c%26v%3D4" alt="samson-16 hero visual" />
+    <img src="https://www.gitskins.com/api/section/hero?username=samson-16&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130339249%3Fu%3D985ea90425d5810c1c6e1280a6e355a037bf9d0c%26v%3D4" alt="Samson Demessie GitHub profile banner" />
   </a>
 </p>
 
@@ -16,31 +18,46 @@
 
 ## The point of view
 
-> Software Engineer | Full-Stack Developer | TypeScript, JavaScript, Python & Go | Building Web, Mobile & Backend Systems
+I build practical software across web, mobile, backend systems, and AI-powered applications. I also work on AI model evaluation, coding benchmarks, and deterministic testing environments.
 
-- 🌐 [Website](https://www.samied.me)
+- 🌐 [Portfolio](https://www.samied.me)
+- 💻 [GitHub](https://github.com/samson-16)
 - 👥 **46** followers · **40** following
 
 *Small, useful work over vague claims.*
+
+## Technologies
+
+**Languages:** TypeScript, JavaScript, Python, Go
+
+**Frontend:** React, Next.js, React Native, Expo, Tailwind CSS
+
+**Backend:** Node.js, NestJS, Express.js, FastAPI, Django
+
+**Databases:** PostgreSQL, MySQL, MongoDB, Redis
+
+**Infrastructure & Tools:** Docker, Kubernetes, Git, GitHub Actions, Prisma
+
+**AI & Evaluation:** LLM Integration, RAG, AI Agents, Model Evaluation, Coding Benchmarks, pytest
 
 ## Products and proof
 
 <table>
 <tr>
 <td width="32%"><b><a href="https://github.com/samson-16/FlowBoard">FlowBoard</a></b></td>
-<td>A selected project from this GitHub profile.<br/><sub>TypeScript · 2 stars</sub></td>
+<td>Backend-focused application development.<br/><sub>TypeScript · 2 stars</sub></td>
 </tr>
 <tr>
-<td width="32%"><b><a href="https://github.com/samson-16/Lucy-sourcing">Lucy-sourcing</a></b></td>
-<td>A selected project from this GitHub profile.<br/><sub>TypeScript · 0 stars</sub></td>
+<td width="32%"><b><a href="https://github.com/samson-16/Lucy-sourcing">Lucy Sourcing</a></b></td>
+<td>Industrial sourcing platform.<br/><sub>TypeScript · 0 stars</sub></td>
 </tr>
 <tr>
 <td width="32%"><b><a href="https://github.com/samson-16/HireLens">HireLens</a></b></td>
-<td>A selected project from this GitHub profile.<br/><sub>TypeScript · 1 star</sub></td>
+<td>Recruitment-focused application.<br/><sub>TypeScript · 1 star</sub></td>
 </tr>
 <tr>
-<td width="32%"><b><a href="https://github.com/samson-16/Pennysubscription-backend">Pennysubscription-backend</a></b></td>
-<td>A selected project from this GitHub profile.<br/><sub>JavaScript · 1 star</sub></td>
+<td width="32%"><b><a href="https://github.com/samson-16/Pennysubscription-backend">Penny Subscription Backend</a></b></td>
+<td>Backend development project.<br/><sub>JavaScript · 1 star</sub></td>
 </tr>
 </table>
 
@@ -48,15 +65,15 @@
 
 <table>
 <tr>
-<td align="center"><b>66</b><br/><sub>repos</sub></td>
-<td align="center"><b>28</b><br/><sub>stars</sub></td>
-<td align="center"><b>159</b><br/><sub>contributions</sub></td>
+<td align="center"><b>66</b><br/><sub>Repositories</sub></td>
+<td align="center"><b>28</b><br/><sub>Stars</sub></td>
+<td align="center"><b>159</b><br/><sub>Contributions</sub></td>
 </tr>
 </table>
 
 ## Let's Connect
 
-I'm always open to interesting collaborations, software engineering opportunities, and conversations about technology. Feel free to reach out through any of the channels below.
+I'm open to interesting collaborations, software engineering opportunities, and conversations about technology.
 
 <p align="center">
   <a href="mailto:samsondemessie@gmail.com">
@@ -78,10 +95,5 @@ I'm always open to interesting collaborations, software engineering opportunitie
 </p>
 
 <p align="center">
-  <a href="https://github.com/samson-16">GitHub</a> ·
-  <a href="https://samied.me">Portfolio</a>
-</p>
-
-<p align="center">
-  <sub>Samson Demessie</sub>
+  <sub>Samson Demessie · Building in public</sub>
 </p>
